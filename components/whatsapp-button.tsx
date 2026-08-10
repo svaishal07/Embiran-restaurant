@@ -3,7 +3,7 @@ import { MessageCircle } from "lucide-react"
 export function WhatsAppButton() {
   return (
     <a
-      href="https://wa.me/919876543210?text=Vanakkam%20EMBIRAN%2C%20I%20have%20a%20question%20about%20your%20restaurant."
+      href="https://wa.me/919876543210?text=Vanakkam%20RESTAURENT%2C%20I%20have%20a%20question%20about%20your%20restaurant."
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with us on WhatsApp"

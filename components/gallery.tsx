@@ -2,7 +2,7 @@ import Image from "next/image"
 import { Reveal } from "@/components/reveal"
 
 const images = [
-  { src: "/images/gallery-1.png", alt: "Fresh dosa being served at EMBIRAN", span: "md:row-span-2" },
+  { src: "/images/gallery-1.png", alt: "Fresh dosa being served at RESTAURENT", span: "md:row-span-2" },
   { src: "/images/gallery-2.png", alt: "Filter coffee in davara tumbler", span: "" },
   { src: "/images/gallery-3.png", alt: "Family dining table setup", span: "" },
   { src: "/images/gallery-4.png", alt: "Chicken biryani platter", span: "md:row-span-2" },
@@ -21,7 +21,7 @@ export function Gallery() {
             <span className="h-px w-8 bg-gold" />
           </p>
           <h2 className="text-balance font-serif text-4xl font-semibold leading-tight text-foreground md:text-5xl">
-            Moments at EMBIRAN
+            Moments at RESTAURENT NAME
           </h2>
         </Reveal>
 

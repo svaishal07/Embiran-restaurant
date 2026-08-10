@@ -32,7 +32,7 @@ export function Navbar() {
       <nav className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 md:px-8">
         <a href="#home" className="group flex flex-col leading-none">
           <span className="font-serif text-xl font-semibold tracking-[0.25em] text-foreground md:text-2xl">
-            EMBIRAN
+            RESTAURENT NAME
           </span>
           <span className="mt-1 text-[10px] uppercase tracking-[0.4em] text-gold">Kinathukadavu</span>
         </a>

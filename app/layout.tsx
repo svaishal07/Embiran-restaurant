@@ -15,9 +15,9 @@ const playfair = Playfair_Display({
 })
 
 export const metadata: Metadata = {
-  title: 'EMBIRAN — South Indian Restaurant, Kinathukadavu',
+  title: 'RESTAURENT NAME — South Indian Restaurant, Kinathukadavu',
   description:
-    'EMBIRAN serves authentic South Indian food in Kinathukadavu — tiffin, meals, biryani and more. A favourite for families, students and travellers on the Coimbatore–Palakkad route.',
+    'RESTAURENT NAME serves authentic South Indian food in Kinathukadavu — tiffin, meals, biryani and more. A favourite for families, students and travellers on the Coimbatore–Palakkad route.',
   generator: 'v0.app',
   icons: {
     icon: [

@@ -21,7 +21,7 @@ export function Footer() {
         <div className="flex flex-col items-center gap-8 text-center">
           <a href="#home" className="flex flex-col items-center leading-none">
             <span className="font-serif text-2xl font-semibold tracking-[0.25em] text-foreground">
-              EMBIRAN
+              RESTAURENT NAME
             </span>
             <span className="mt-1.5 text-[10px] uppercase tracking-[0.4em] text-gold">
               South Indian · Kinathukadavu
@@ -56,7 +56,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-border pt-8 text-xs text-muted-foreground sm:flex-row">
-          <p>© {new Date().getFullYear()} EMBIRAN Restaurant, Kinathukadavu. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} RESTAURENT NAME Restaurant, Kinathukadavu. All rights reserved.</p>
           <p>Family Dining · NH 544, Coimbatore District</p>
         </div>
       </div>

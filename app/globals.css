@@ -217,7 +217,7 @@
   }
 }
 
-@keyframes embiran-fade-in {
+@keyframes restaurent-name-fade-in {
   from {
     opacity: 0;
     transform: translateY(16px);
@@ -255,7 +255,7 @@
 }
 
 .animate-fade-in {
-  animation: embiran-fade-in 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: restaurent-name-fade-in 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 .animate-float-slow {
   animation: float-slow 6s ease-in-out infinite;

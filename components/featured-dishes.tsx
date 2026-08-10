@@ -3,7 +3,7 @@ import { Reveal } from "@/components/reveal"
 
 const dishes = [
   {
-    name: "EMBIRAN Special Chicken Biryani",
+    name: "RESTAURENT Special Chicken Biryani",
     desc: "Seeraga samba rice slow-cooked on dum with tender chicken, whole spices and fried onions. Served with brinjal gravy and onion raita.",
     price: "₹220",
     img: "/images/dish-biryani.png",

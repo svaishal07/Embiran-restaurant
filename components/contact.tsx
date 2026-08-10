@@ -27,7 +27,7 @@ export function Contact() {
             <span className="h-px w-8 bg-gold" />
           </p>
           <h2 className="text-balance font-serif text-4xl font-semibold leading-tight text-foreground md:text-5xl">
-            Find EMBIRAN on the Highway
+            Find RESTAURENT NAME on the Highway
           </h2>
           <p className="mt-4 text-pretty leading-relaxed text-muted-foreground">
             We are right on the Coimbatore–Palakkad route at Kinathukadavu. Walk in anytime — no
@@ -55,7 +55,7 @@ export function Contact() {
 
             <div className="relative overflow-hidden rounded-2xl border border-border">
               <iframe
-                title="EMBIRAN location map"
+                title="RESTAURENT NAME location map"
                 src="https://www.google.com/maps?q=Kinathukadavu,Coimbatore,Tamil+Nadu&output=embed"
                 className="h-full min-h-80 w-full grayscale-[40%] invert-[92%] hue-rotate-180"
                 loading="lazy"

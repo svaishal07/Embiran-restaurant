@@ -16,7 +16,7 @@ export function About() {
           <div className="relative overflow-hidden rounded-2xl">
             <Image
               src="/images/about-interior.png"
-              alt="The dining room at EMBIRAN, Kinathukadavu"
+              alt="The dining room at RESTAURENT NAME, Kinathukadavu"
               width={720}
               height={840}
               className="h-[420px] w-full object-cover md:h-[560px]"
@@ -40,7 +40,7 @@ export function About() {
             Where Kinathukadavu Comes to Eat
           </h2>
           <p className="mt-6 text-pretty leading-relaxed text-muted-foreground">
-            EMBIRAN started in 2014 as a modest family kitchen along the Coimbatore–Palakkad highway,
+            RESTAURENT NAME started in 2014 as a modest family kitchen along the Coimbatore–Palakkad highway,
             serving honest South Indian food to locals, lorry drivers, and travellers passing through
             Kinathukadavu. Our masalas are ground fresh each morning, biryanis are slow-cooked on dum,
             and filter coffee is brewed the old-fashioned way with Nilgiri chicory.
@@ -49,7 +49,7 @@ export function About() {
             Today we are a favourite for weekend family lunches, college students grabbing a quick
             tiffin, and tourists stopping for a proper Tamil meal before heading to Kerala or the
             hills. Spacious seating, affordable portions, and flavours that taste like home — that is
-            the EMBIRAN promise.
+            the RESTAURENT NAME promise.
           </p>
 
           <div className="mt-10 grid grid-cols-2 gap-6 sm:grid-cols-4">

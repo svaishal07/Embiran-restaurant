@@ -6,7 +6,7 @@ export function Hero() {
     <section id="home" className="relative flex min-h-screen items-center overflow-hidden">
       <Image
         src="/images/hero-dish.png"
-        alt="Signature South Indian platter at EMBIRAN"
+        alt="Signature South Indian platter at RESTAURENT"
         fill
         priority
         className="object-cover"
@@ -37,7 +37,7 @@ export function Hero() {
             className="animate-fade-in mt-6 max-w-lg text-pretty text-base leading-relaxed text-muted-foreground opacity-0 md:text-lg"
             style={{ animationDelay: "300ms" }}
           >
-            From crisp ghee dosas to slow-cooked Chettinad biryanis, EMBIRAN brings the soul of
+            From crisp ghee dosas to slow-cooked Chettinad biryanis, RESTAURENT NAME brings the soul of
             traditional Tamil cuisine to Kinathukadavu — a welcoming stop for families, students,
             and travellers on the Coimbatore–Palakkad route.
           </p>
